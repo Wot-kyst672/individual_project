@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Галерея - Звёздные войны. Боевые дроиды.</title>
+    <link rel="stylesheet" href="galery_styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="gallery-body">
+    <header class="gallery-header">
+        <h1>Галерея боевых дроидов</h1>
+        <nav class="main-nav">
+            <a href="index.html" class="nav-link"><i class="fas fa-home"></i> Главная</a>
+            <a href="contacts.html" class="nav-link"><i class="fas fa-info-circle"></i> Предложения и вопросы</a>
+        </nav>
+    </header>
+
+    <main class="gallery-container">
+        <div class="controls-panel">
+            <div class="stats">
+                <span class="stat-item">
+                    <i class="fas fa-image"></i>
+                    Изображений: <span id="image-counter">0</span>
+                </span>
+                <span class="stat-item">
+                    <i class="fas fa-heart"></i>
+                    Всего лайков: <span id="total-likes">0</span>
+                </span>
+            </div>
+        </div>
+
+        <div class="filters">
+            <h3><i class="fas fa-filter"></i> Фильтры:</h3>
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">Все</button>
+                <button class="filter-btn" data-filter="people">Наземные дроиды</button>
+                <button class="filter-btn" data-filter="people">Воздушные дроиды</button>
+                <button class="filter-btn" data-filter="people">Пехотные дроиды</button>
+                <button class="filter-btn" data-filter="people">Дроиды танки</button>
+            </div>
+        </div>
+        <div class="gallery-grid" id="image-gallery">
+
+            <article class="card" data-category="nature">
+                <div class="card-image">
+                    <img src="images/B1.jpg" 
+                        alt="Изображение дроида B1"
+                        class="gallery-img"
+                        loading="lazy">
+                    <div class="image-overlay">
+                        <button class="like-btn" data-id="1">
+                            <i class="fa-solid fa-heart"></i> 
+                            <span class="like-count">0</span>
+                        </button>
+                        <button class="zoom-btn">
+                            <i class="fas fa-expand"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <h3 class="image-title">B1, Battle Droid Federation (Боевой дроид федерации)</h3>
+                        <p class="image-description">Стоимость: от 900 до 1800 кредитов</p>
+                        <p class="image-description">Высота: 1,91 метра</p>
+                        <p class="image-description">Броня: отсутствует</p>
+                        <p class="image-description">Вооружение: чаще всего имеют при себе бластерный карабин E5, но могут носить практически любое оружее</p>
+                        <p class="image-description">Один из самых распрастранённых дройдов КНС, особой брони не имеет, ИИ крайне примитивный и медленный, при этом дроид очень дешёвый, их сила в колличестве. Использовались повсеместно: для войскового боя, для патрулей, как полицеёские дройды и тд. имеет огромное количество модификаций для разных целей.</p>
+                    <div class="image-tags">
+                        <span class="tag">Пехотные дроиды</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card" data-category="nature">
+                <div class="card-image">
+                    <img src="images/B2.jpg" 
+                        alt="Изображение дроида B1"
+                        class="gallery-img"
+                        loading="lazy">
+                    <div class="image-overlay">
+                        <button class="like-btn" data-id="1">
+                            <i class="fa-solid fa-heart"></i> 
+                            <span class="like-count">0</span>
+                        </button>
+                        <button class="zoom-btn">
+                            <i class="fas fa-expand"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <h3 class="image-title">B2, Super Battle Droid (Супер боевой дроид)</h3>
+                        <p class="image-description">Стоимость: 3300/6000 кредитов</p>
+                        <p class="image-description">Высота: 1,93 метра</p>
+                        <p class="image-description">Броня: средняя</p>
+                        <p class="image-description">Вооружение: встроенные в руки спаренные бластерные пушки или рактная установка</p>
+                        <p class="image-description">Один из самых распрастранённых дройдов КНС, имеет хорошую броню и вооружение и броню, но не очень хороший ИИ, использовался для штурма и войскового боя.</p>
+                    <div class="image-tags">
+                        <span class="tag">Пехотные дроиды</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card" data-category="nature">
+                <div class="card-image">
+                    <img src="images/B3.jpg" 
+                        alt="Изображение дроида B1"
+                        class="gallery-img"
+                        loading="lazy">
+                    <div class="image-overlay">
+                        <button class="like-btn" data-id="1">
+                            <i class="fa-solid fa-heart"></i> 
+                            <span class="like-count">0</span>
+                        </button>
+                        <button class="zoom-btn">
+                            <i class="fas fa-expand"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <h3 class="image-title">B3, Ultra Battle Droid (Ультра боевой дроид)</h3>
+                        <p class="image-description">Стоимость: 13400 Кредитов</p>
+                        <p class="image-description">Высота: 4 метра</p>
+                        <p class="image-description">броня: средняя</p>
+                        <p class="image-description">Вооружение: 2 тяжёлых автоматических бластера, огнемёт, пусковая ракетная установка, плазменный излучатель.</p>
+                        <p class="image-description">Крайне редкий боевой дроид, его редкость связанна с высокой стоймостью и слишком большими размерами для участия в массовых столкновениях. Они пременялись для особых задач высокой важности, обладали бронёй из картозисного сплава, крайне обширным спектром вооружения и неплохим ИИ благодаря чему являлись крайне опасным соперником.</p>
+                    <div class="image-tags">
+                        <span class="tag">Особые дроиды</span>
+                        <span class="tag">Пехотные дроиды</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card" data-category="nature">
+                <div class="card-image">
+                    <img src="images/BX.jpg" 
+                        alt="Изображение дроида B1"
+                        class="gallery-img"
+                        loading="lazy">
+                    <div class="image-overlay">
+                        <button class="like-btn" data-id="1">
+                            <i class="fa-solid fa-heart"></i> 
+                            <span class="like-count">0</span>
+                        </button>
+                        <button class="zoom-btn">
+                            <i class="fas fa-expand"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <h3 class="image-title">BX, BX-series droid commando (Дроид-командос серии BX)</h3>
+                        <p class="image-description">Стоимость: кредитов</p>
+                        <p class="image-description">Высота: 1,91 метра</p>
+                        <p class="image-description">Броня: легкая</p>
+                        <p class="image-description">Вооружение: обычно бластерный карабин E5 и вибро-клинки, способны хорошо орудовать почти чем угодно </p>
+                        <p class="image-description">Довольно редкий дроид в силу своей цены, но в тоже время востребованный, благодаря хорошему ИИ и высокой ловкости прменяются на спецоперациях. Бронирование торса неплохое, но голова очень уязвима.</p>
+                    <div class="image-tags">
+                        <span class="tag">Особые дроиды</span>
+                        <span class="tag">пехотные дроиды</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card" data-category="nature">
+                <div class="card-image">
+                    <img src="images/droideka.jpg" 
+                        alt="Изображение дроида B1"
+                        class="gallery-img"
+                        loading="lazy">
+                    <div class="image-overlay">
+                        <button class="like-btn" data-id="1">
+                            <i class="fa-solid fa-heart"></i> 
+                            <span class="like-count">0</span>
+                        </button>
+                        <button class="zoom-btn">
+                            <i class="fas fa-expand"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <h3 class="image-title">Droideka (Дройдека)</h3>
+                        <p class="image-description">Стоимость: 9000/21000 кредитов</p>
+                        <p class="image-description">Высота: 1,83 метра</p>
+                        <p class="image-description">Вооружение: два спаренных бластера</p>
+                        <p class="image-description">Броня: лёгкая, силовое поле</p>
+                        <p class="image-description">Редкий в силу цены, но очень опасный дроид, обладает высокой огневой мощью против пехоты и хорошей защитой, использовалась как передвжная турель, при этом складываясь в состояние колеса обладает высокой скоростью. ИИ довольно примитивный.</p>
+                    <div class="image-tags">
+                        <span class="tag">Особые дроиды</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card" data-category="nature">
+                <div class="card-image">
+                    <img src="images/DSD1.jpg" 
+                        alt="Изображение дроида B1"
+                        class="gallery-img"
+                        loading="lazy">
+                    <div class="image-overlay">
+                        <button class="like-btn" data-id="1">
+                            <i class="fa-solid fa-heart"></i> 
+                            <span class="like-count">0</span>
+                        </button>
+                        <button class="zoom-btn">
+                            <i class="fas fa-expand"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <h3 class="image-title">DSD1, Dwarf spider droid (карликовый дроид-паук)</h3>
+                        <p class="image-description">Стоимость: 8500 кредитов</p>
+                        <p class="image-description">Высота: 1,98 метра</p>
+                        <p class="image-description">Вооружение: бластерная/лазерная пушка и механизм самоуничтожения</p>
+                        <p class="image-description">Броня: средняя</p>
+                        <p class="image-description">Довольно распространённый дроид, несмотря на свою цену, обладал хорошей огневой мощью способной пробивать даже тяжёлые танки, без дефлекторных щитов. Прменялись как лёгкие противотанковые дройды или для поддерки пехоты. Также стоит отметить способность перемещаться по вертикальным поверхностям, что увеличивает возможности для использования.</p>
+                    <div class="image-tags">
+                        <span class="tag">Пехотные дроиды</span>
+                        <span class="tag">Особые дроиды</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card" data-category="nature">
+                <div class="card-image">
+                    <img src="images/LM432.webp" 
+                        alt="Изображение дроида B1"
+                        class="gallery-img"
+                        loading="lazy">
+                    <div class="image-overlay">
+                        <button class="like-btn" data-id="1">
+                            <i class="fa-solid fa-heart"></i> 
+                            <span class="like-count">0</span>
+                        </button>
+                        <button class="zoom-btn">
+                            <i class="fas fa-expand"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <h3 class="image-title">LM432, Crab droid LM432 (Дроид-краб LM432)</h3>
+                        <p class="image-description">Стоимость: 40000 - 80000 кредитов</p>
+                        <p class="image-description">Высота: 1,89 метра</p>
+                        <p class="image-description">Длинна: в среднем 4,7 метров</p>
+                        <p class="image-description">Броня: тяжёлая пехотная</p>
+                        <p class="image-description">Вооружение: скорострельные бластерные пушки/ионные пушки, или миномёты для запуска термальных детонаторов, или пусковые утановки для торпед</p>
+                        <p class="image-description">Очень редкий на полях сражения дроид из за своей крайне выскокой цены, обладает хорошей защитой и выскокой огневой мощью, с различными типами вооружения. Также обладает выкокой проходимостью и возможностью перемещаться по вертикальным поверхностям.</p>
+                    <div class="image-tags">
+                        <span class="tag">Особые дроиды</span>
+                        <span class="tag">Тяжелые дроиды</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card" data-category="nature">
+                <div class="card-image">
+                    <img src="images/octuptarra.webp" 
+                        alt="Изображение дроида B1"
+                        class="gallery-img"
+                        loading="lazy">
+                    <div class="image-overlay">
+                        <button class="like-btn" data-id="1">
+                            <i class="fa-solid fa-heart"></i> 
+                            <span class="like-count">0</span>
+                        </button>
+                        <button class="zoom-btn">
+                            <i class="fas fa-expand"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <h3 class="image-title">Tri-droid, Octuptarra magna tri-droid (Три-дроид, Три-дроид типа Октуптарра-магна)</h3>
+                        <p class="image-description">Стоимость: 100000 кредитов</p>
+                        <p class="image-description">Высота: 14,9 метра</p>
+                        <p class="image-description">Броня: тяжёлая</p>
+                        <p class="image-description">Вооружение: три тяжёлых лазрных пушки или пушки с артилерийскими снарядами</p>
+                        <p class="image-description">Относительно редкий тяжёлый дроид, обрадал огромным ростом, высокой огневой мощью и тяжёлой бронёй, был спосбоден быстро менять направление выстрелов. Сенсоры распологальмь с трёх сторон обеспечивая хороший обзор. Использовался как штурмовой или противотанковый дроид. Обладал высокой проходимостью и спобностью зависать на вертикальных поверзностях.</p>
+                    <div class="image-tags">
+                        <span class="tag">Тяжелые дроиды</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card" data-category="nature">
+                <div class="card-image">
+                    <img src="images/HMP.webp" 
+                        alt="Изображение дроида B1"
+                        class="gallery-img"
+                        loading="lazy">
+                    <div class="image-overlay">
+                        <button class="like-btn" data-id="1">
+                            <i class="fa-solid fa-heart"></i> 
+                            <span class="like-count">0</span>
+                        </button>
+                        <button class="zoom-btn">
+                            <i class="fas fa-expand"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <h3 class="image-title">HMP, heavy missile platform (тяжёлая ракетная платформа, дроид-ганшип)</h3>
+                        <p class="image-description">Стоимость: 60000 кредитов</p>
+                        <p class="image-description">Высота: 2,78 -  3,1 метра</p>
+                        <p class="image-description">Длинна: 12,3 - 12,46 метров</p>
+                        <p class="image-description">Ширина: 9,75 - 11 метров</p>
+                        <p class="image-description">Броня: Тяжёлая, дефлекторный щит</p>
+                        <p class="image-description">Вооружение: 2 скорострельные спаренные бластерные пушки, 1 лазерная пушка средней мощности, 2 скорострельные лазерные пушки, 14 торпед/ракет/бомб</p>
+                        <p class="image-description">Довольно распространённый летающий дроид, очень опасная и эффективная боевая единица, обладает огромной огневой мощью, очень хорошей защитой, даже по меркам наземной техники. Имеет возможность перевозить взвод пехотных дройдов вместо ракет. Питается с помощью мини ядерного реактора, так что даже сбитый HMP обладает возможностью навредит противнику, упав на его позиции. </p>
+                    <div class="image-tags">
+                        <span class="tag">Воздушные дроиды</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card" data-category="nature">
+                <div class="card-image">
+                    <img src="images/IG100.webp" 
+                        alt="Изображение дроида B1"
+                        class="gallery-img"
+                        loading="lazy">
+                    <div class="image-overlay">
+                        <button class="like-btn">
+                            <i class="fa-solid fa-heart"></i> 
+                            <span class="like-count">0</span>
+                        </button>
+                        <button class="zoom-btn">
+                            <i class="fas fa-expand"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <h3 class="image-title">IG-100, IG-100 Magna guard (Магна страж IG-100)</h3>
+                        <p class="image-description">Стоимость: 29000 кредитов</p>
+                        <p class="image-description">Высота: 2 метра</p>
+                        <p class="image-description">Броня: легкая</p>
+                        <p class="image-description">Вооружение: Обычно электро-посохи из материала способного противостоять световому мечу, способны хорошо орудовать почти чем угодно</p>
+                        <p class="image-description">Редкий дроид, используются как телохранители важных персон, в массовых столкновениях почти не применялись, цена по большей части связанна с качественными компонентами и самообучающимся ИИ с хорошей поведенчиской матрицей, в котором заложенны навыки рукопашного боя, на очень высоком уровне.</p>
+                    <div class="image-tags">
+                        <span class="tag">Особые дроиды</span>
+                        <span class="tag">Пехотные дроиды</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-image">
+                    <img src="images/super_tactical.webp" 
+                        alt="Изображение дроида B1"
+                        class="gallery-img"
+                        loading="lazy">
+                    <div class="image-overlay">
+                        <button class="like-btn">
+                            <i class="fa-solid fa-heart"></i> 
+                            <span class="like-count">0</span>
+                        </button>
+                        <button class="zoom-btn">
+                            <i class="fas fa-expand"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <h3 class="image-title">Super tactical droid (Супер тактический дроид)</h3>
+                        <p class="image-description">Стоимость: кредитов</p>
+                        <p class="image-description">Высота: 1,91 метра</p>
+                        <p class="image-description">Броня: легкая</p>
+                        <p class="image-description">Вооружение: обычно не носят оружее, но иногда носят бластерный карабин E5, способны хорошо орудовать почти чем угодно </p>
+                        <p class="image-description">Невероятно редкие дроиды, являлись генералами армий, вся их цена - это ИИ, саообучающийся ИИ с самосознанием и террабайтами загруженных в него тактических и стратегических приёмов для поля боя. Один такой дроид мог перевернуть ход сражения, они зачастую были намного эффективнее командиров из плоти и крови.</p>
+                    <div class="image-tags">
+                        <span class="tag">Особые дроиды</span>
+                    </div>
+                </div>
+            </article>
+
+<!-- --------------------------Пустая карточка------------------------------------
+            <article class="card" data-category="">
+                <div class="card-image">
+                    <img src="" 
+                        alt=""
+                        class=""
+                        loading="">
+                    <div class="image-overlay">
+                        <button class="like-btn" data-id="1">
+                            <i class="fa-solid fa-heart"></i> 
+                            <span class="like-count">0</span>
+                        </button>
+                        <button class="zoom-btn">
+                            <i class="fas fa-expand"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <h3 class="image-title">B1, Battle Droid Federation</h3>
+                        <p class="image-description">Стоимость:</p>
+                        <p class="image-description">Высота:</p>
+                        <p class="image-description">Броня:</p>
+                        <p class="image-description">Вооружение:</p>
+                        <p class="image-description"></p>
+                    <div class="image-tags">
+                        <span class="tag">Пехотные дроиды</span>
+                    </div>
+                </div>
+            </article>
+-->
+            
+        </div>
+
+        <aside class="gallery-info">
+            <h3><i class="fas fa-lightbulb"></i> Интересный факт</h3>
+            <p>Прозвище дройдек - "Перекати смерть", является каламбуром отсылающим на перекати поле из-за фактического сходства в режиме колеса. Такое наименование было дано не просто так, они были настолько опасны для пехоты, что их боялись даже джедаи, ибо тройка таких дроидо спокойно могла свести даже джедаев в могилу (хотя более опытные джедаи знают как с ними эффективно бороться).</p>
+        </aside>
+    </main>
+
+    <footer class="gallery-footer">
+        <div class="footer-content">
+            <p>&copy; <span id="current-year">2026</span> [Иванов Виктор], студент 1 курса</p>
+            <p class="js-status">JavaScript загружен и работает!</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
